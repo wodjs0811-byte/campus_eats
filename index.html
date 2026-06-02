@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Eats</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Campus Eats</h1>
+
+        <nav>
+
+            <a href="#home">홈</a>
+            <a href="#restaurant">맛집</a>
+            <a href="#review">리뷰</a>
+            <a href="#contact">문의</a>
+
+            <button id="darkModeBtn">
+                🌙 다크모드
+            </button>
+
+        </nav>
+
+    </header>
+
+    <section id="home">
+
+        <h2>학교 주변 맛집 추천</h2>
+
+        <p>
+            학생들이 직접 추천하는 맛집 모음
+        </p>
+
+    </section>
+
+    <section id="restaurant">
+
+        <h2>인기 맛집</h2>
+
+        <div class="filter-buttons">
+
+            <button onclick="filterCards('all')">전체</button>
+
+            <button onclick="filterCards('korean')">한식</button>
+
+            <button onclick="filterCards('cafe')">카페</button>
+
+            <button onclick="filterCards('burger')">패스트푸드</button>
+
+        </div>
+
+        <div class="card korean">
+
+            <img src="https://images.unsplash.com/photo-1512003867696-6d5ce6835040?auto=format&fit=crop&w=1200&q=80">
+
+            <h3>김치찌개 맛집</h3>
+
+            <p>든든한 한 끼 추천</p>
+
+        </div>
+
+        <div class="card cafe">
+
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80">
+
+            <h3>감성 카페</h3>
+
+            <p>공부하기 좋은 카페</p>
+
+        </div>
+
+        <div class="card burger">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80">
+
+            <h3>수제버거</h3>
+
+            <p>학생 인기 메뉴</p>
+
+        </div>
+
+    </section>
+
+    <section id="review">
+
+        <h2>학생 리뷰</h2>
+
+        <p>★★★★★ 가격도 좋고 맛있어요</p>
+
+        <p>★★★★★ 시험기간에 자주 갑니다</p>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>문의하기</h2>
+
+        <form>
+
+            <input type="text" placeholder="이름">
+
+            <input type="email" placeholder="이메일">
+
+<textarea placeholder="내용"></textarea>
+
+            <button type="submit">
+                보내기
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
